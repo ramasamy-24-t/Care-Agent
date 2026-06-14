@@ -1,0 +1,25 @@
+# Environments
+.env
+.env.local
+.env.*.local
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# Caches and Python files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# System-specific
+Thumbs.db
+Desktop.ini
